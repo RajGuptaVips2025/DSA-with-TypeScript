@@ -1,7 +1,7 @@
 const selectionSort = (arr: number[], n: number): void => {
     for (let i = 0; i <= n - 2; i++) {
         let mini: number = i;
-        for (let j = i; j <= n - 1; j++) {
+        for (let j = i+1; j <= n - 1; j++) {
             if (arr[j]! < arr[mini]!) {
                 mini = j;
             }
