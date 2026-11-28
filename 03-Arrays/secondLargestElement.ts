@@ -6,8 +6,8 @@ const largestElementArray = (arr: number[], length: number):number =>{
         if (arr[i]! > largest) {
             secondLargest = largest;
             largest = arr[i]!;
-        }else if(arr[i] < largest && arr[i] > secondLargest){
-            secondLargest = arr[i];
+        }else if(arr[i]! < largest && arr[i]! > secondLargest){
+            secondLargest = arr[i]!;
         }// else if condition is important as it is used because it might happen that there is no value greater than largest so it might be possible that we won't find our second largest because of the if condition and it stays a negative value but here it helps in finding a better runner up in that case.
     }
     return secondLargest;
